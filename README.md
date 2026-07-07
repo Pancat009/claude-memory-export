@@ -1,4 +1,10 @@
-# Claude Export to Excel
+# Claude Exporter
+
+[中文](README.md) | [English](README_EN.md)
+
+在你导出Claude所有数据之后，您可以使用这个工具把记忆转成 Excel 方便你查看和复制过往的历史记录。
+
+目前以 Excel 导出做为示例，如果你想改成其他的格式，也可以使用你的其他AI工具帮忙！
 
 把 Claude 数据导出包转换成一个可搜索、可筛选的 Excel 工作簿，方便查看历史会话、记忆、项目、Design Chats、附件/文件元数据和原始 JSON 结构。
 
@@ -128,4 +134,3 @@ Claude 导出包里可能包含：
 ### 能用来抽取任意对话记忆吗？
 
 可以辅助抽取。你可以在 Excel 里按关键词、时间、标题、sender、UUID 筛选，找到相关对话和记忆。对于长文本，查看相同 message 的多个 chunk 行即可拼回完整内容。
-
