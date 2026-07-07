@@ -1,4 +1,4 @@
-# Claude Exporter
+# Claude Memory Exporter
 
 [中文](README.md) | [English](README_EN.md)
 
