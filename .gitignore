@@ -1,0 +1,11 @@
+*.zip
+*.xlsx
+*.json
+projects/
+design_chats/
+outputs/
+chatgpt_import_*/
+conversation_pretty.json
+pretty.json
+.spreadsheet_build/
+__pycache__/
